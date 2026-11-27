@@ -49,3 +49,11 @@ Android Studio でプロジェクトを開くか、コマンドラインから�
 ```
 
 生成されたAPKは `app/build/outputs/apk/debug/` に出力されます。
+
+## プレイ中の画面
+
+会話画面では、ぼかした学校の廊下の背景の上にキャラクターが表示され、画面下の半透明のウィンドウにセリフが1文字ずつ表示されます。実際にゲームで使われている背景とキャラクターです。
+
+| 背景（学校の廊下） | キャラクター（カマキリ） |
+| :---: | :---: |
+| <img src="app/src/main/res/drawable/title_screen_background_image.png" width="420" alt="会話画面の背景"> | <img src="app/src/main/res/drawable/kamakiri.png" width="220" alt="キャラクターのカマキリ"> |
